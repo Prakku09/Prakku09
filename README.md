@@ -65,6 +65,5 @@ Git • GitHub • Jupyter • Google Colab • VS Code
 
 📧 **Email:** [sprakriti0193@gmail.com](mailto:sprakriti0193@gmail.com)
 💻 **GitHub:** [@Prakku09](https://github.com/Prakku09)
-
 ---
 > Building, experimenting, and turning ideas into working AI systems. 🚀
