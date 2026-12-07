@@ -35,7 +35,6 @@ Student carpooling platform designed to connect university students travelling a
 **React • Node.js • Express • MongoDB**
 
 ---
-
 ## 🛠️ Tech Stack
 
 **Languages:**
