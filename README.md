@@ -58,9 +58,6 @@ Git • GitHub • Jupyter • Google Colab • VS Code
 ---
 ## 📊 GitHub
 
-![Top Languages]
-## 📊 GitHub
-
 ![Top Languages](https://github-stats-extended.vercel.app/api/top-langs/?username=Prakku09&theme=dark&hide_border=false&layout=compact&langs_count=8)
 
 ---
